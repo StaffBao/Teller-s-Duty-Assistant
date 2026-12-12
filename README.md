@@ -3,7 +3,9 @@ If you don’t want to spend all day at work only to pay for a second shift on t
 
 ---
 
-**[Download · TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/raw/main/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[First-time setup](docs/INSTALL.md)**  ·  **[中文安装教程](docs/INSTALL.zh-CN.md)**  ·  [中文说明](README.zh-CN.md)
+**[Download · TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[First-time setup](docs/INSTALL.md)**  ·  **[中文安装教程](docs/INSTALL.zh-CN.md)**  ·  [中文说明](README.zh-CN.md)
+
+**Where is the ZIP?** [Releases](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/tag/v0.1.7) → **Assets** → **TellerAssistant-0.1.7-win-x64.zip**. The same ZIP is also listed above this README.
 
 Steam · Windows x64 · MelonLoader 0.7.3 · English / 简体中文
 
@@ -11,7 +13,7 @@ New to mods? Start with the **[installation guide](docs/INSTALL.md)**. The downl
 
 《囚徒的柜台》柜员助手支持自动点钞、配钞、验钞与证件核对。第一次装 MOD 请先看[中文安装教程](docs/INSTALL.zh-CN.md)，中英文共用同一个下载包。
 
-![Bilingual panel preview showing a pawn ticket for 375, 275 in cash and a missing ID](docs/images/pawn-preview.png)
+![Bilingual panel preview showing a pawn ticket for 375, 275 in cash and a missing ID](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/pawn-preview.png)
 
 In this example the customer wants 375. You have 275 on the counter. **F5** suggests two 50s and flags a missing ID. **F3** adds those notes if you decide to pay. You still decide whether to stamp, approve or reject the transaction.
 
@@ -28,7 +30,9 @@ Press **F8**, click **Follow game**, **简体中文** or **English** at the bott
 
 If the game’s language is unavailable at startup, the panel initially uses the system UI language (Chinese for Chinese locales, otherwise English). During a change, it keeps the last available language. If detection fails, choose a language manually. After closing the game you can also put just `auto`, `zh` or `en` in `UserData/TellerAssistant.language.ini`. Delete that file to restore automatic selection.
 
-![F8 language selector and settings preview](docs/images/language-preview.png)
+![F8 language selector and settings preview](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/language-preview.png)
+
+**F8** → **Follow game** · **简体中文** · **English** → **F8** to close.
 
 ## Compatibility
 
@@ -48,7 +52,7 @@ MelonLoader lists the [.NET 6 Desktop Runtime](https://github.com/LavaGang/Melon
 
 1. Close the game. In Steam, open the game's **Manage → Browse local files**. The folder containing `Teller's Duty.exe` is the game folder.
 2. If MelonLoader is missing, follow its [official instructions](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer). Use the x64 version. Avoid installing a second loader on top of an existing one. Run the game once and let MelonLoader finish generating its assemblies, then exit.
-3. Download [TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/raw/main/TellerAssistant-0.1.7-win-x64.zip) from the top of this page. Extract it outside the game directory. The ZIP with the game mod in its name is the one you need.
+3. Download **TellerAssistant-0.1.7-win-x64.zip** from the repository's **Releases**. Extract it outside the game directory. GitHub's automatic source archives do not contain a playable DLL.
 4. Copy only `Mods/TellerAssistant.dll` into the game's `Mods` directory. Create the directory if needed. The result should be `<game>/Mods/TellerAssistant.dll`. Keep a single copy.
 5. Start the game from Steam. Look for `Teller's Duty Assistant v0.1.7` in `MelonLoader/Latest.log`. At the counter, press **F5** to check the panel.
 
