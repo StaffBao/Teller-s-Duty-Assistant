@@ -3,7 +3,7 @@ If you don’t want to spend all day at work only to pay for a second shift on t
 
 ---
 
-**[Download v0.1.7 for Windows x64](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[First-time setup](docs/INSTALL.md)**  ·  **[中文安装教程](docs/INSTALL.zh-CN.md)**  ·  [中文说明](README.zh-CN.md)
+**[Download · TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/raw/main/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[First-time setup](docs/INSTALL.md)**  ·  **[中文安装教程](docs/INSTALL.zh-CN.md)**  ·  [中文说明](README.zh-CN.md)
 
 Steam · Windows x64 · MelonLoader 0.7.3 · English / 简体中文
 
@@ -48,7 +48,7 @@ MelonLoader lists the [.NET 6 Desktop Runtime](https://github.com/LavaGang/Melon
 
 1. Close the game. In Steam, open the game's **Manage → Browse local files**. The folder containing `Teller's Duty.exe` is the game folder.
 2. If MelonLoader is missing, follow its [official instructions](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer). Use the x64 version. Avoid installing a second loader on top of an existing one. Run the game once and let MelonLoader finish generating its assemblies, then exit.
-3. Download **TellerAssistant-0.1.7-win-x64.zip** from the repository's **Releases**. Extract it outside the game directory. GitHub's automatic source archives do not contain a playable DLL.
+3. Download [TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/raw/main/TellerAssistant-0.1.7-win-x64.zip) from the top of this page. Extract it outside the game directory. The ZIP with the game mod in its name is the one you need.
 4. Copy only `Mods/TellerAssistant.dll` into the game's `Mods` directory. Create the directory if needed. The result should be `<game>/Mods/TellerAssistant.dll`. Keep a single copy.
 5. Start the game from Steam. Look for `Teller's Duty Assistant v0.1.7` in `MelonLoader/Latest.log`. At the counter, press **F5** to check the panel.
 

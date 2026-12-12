@@ -1,6 +1,6 @@
 # 柜员助手 0.1.7
 
-**[下载 Windows x64 玩家包](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[第一次安装请点这里](docs/INSTALL.zh-CN.md)**  ·  [English](README.md)
+**[下载 Windows x64 玩家包](https://github.com/StaffBao/Teller-s-Duty-Assistant/raw/main/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[第一次安装请点这里](docs/INSTALL.zh-CN.md)**  ·  [English](README.md)
 
 ![柜员助手中英文界面示意，典当单据金额 375，桌上已有 275，同时缺少身份证](docs/images/pawn-preview.png)
 
@@ -31,7 +31,7 @@
 
 1. 退出游戏。在 Steam 库中右键《囚徒的柜台》，选择“管理 → 浏览本地文件”，找到含有 `Teller's Duty.exe` 的目录。
 2. 如果尚未安装 MelonLoader，请按[官方指南](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)安装 x64 版。已装其他加载器时先确认兼容性。启动一次游戏，等加载器生成接口文件后退出。
-3. 在 GitHub 的 Releases 中下载 **TellerAssistant-0.1.7-win-x64.zip**。自动生成的 Source code 压缩包只含源码。先把玩家包解压到游戏目录以外。
+3. 在仓库首页下载 [TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/raw/main/TellerAssistant-0.1.7-win-x64.zip)。先把玩家包解压到游戏目录以外。
 4. 仅把包内的 `Mods/TellerAssistant.dll` 放进游戏安装目录的 `Mods` 文件夹。没有该文件夹可自行新建。最终路径应为 `游戏目录/Mods/TellerAssistant.dll`。同一时间只保留一个版本。
 5. 从 Steam 启动游戏。看到顾客单据后按 F5。也可查看 `MelonLoader/Latest.log` 是否包含 `Teller's Duty Assistant v0.1.7`。
 
