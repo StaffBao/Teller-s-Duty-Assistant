@@ -2,15 +2,15 @@
 If you don’t want to spend all day at work only to pay for a second shift on this game, this mod is for you. Teller's Duty Assistant is a mod for Teller's Duty （囚徒的牢笼） that automates cash counting, checks IDs, passbooks, and pawn documents against daily rules, detects potential counterfeit bills, and prepares exact payouts with a single keypress. Spend less time counting money and more time enjoying the story! 
 
 
-**[Download · 下载玩家版 ZIP](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[Install · 安装步骤](#install)**  ·  [中文说明](README.zh-CN.md)  ·  [Controls](#controls)
+**[Download · 下载玩家版 ZIP](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[Install · 安装步骤](#install)**  ·  [Screenshots · 实机展示](#screenshots)  ·  [中文说明](README.zh-CN.md)  ·  [Controls](#controls)
 
 **TellerAssistant-0.1.7-win-x64.zip** · Windows x64 · Steam · MelonLoader 0.7.3
 
 《囚徒的柜台》柜员助手提供中英文界面。按 **F5** 核对单据、证件和现金，按 **F3** 补齐差额。是否盖章由你决定。
 
-![Bilingual panel preview showing a pawn ticket for 375, 275 in cash and a missing ID](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/pawn-preview.png)
+**Supported game · 适用游戏**　[Teller's Duty（囚徒的柜台）on Steam](https://store.steampowered.com/app/3428570/Tellers_Duty/)
 
-In this example the customer wants 375. You have 275 on the counter. **F5** suggests two 50s and flags a missing ID. **F3** adds those notes if you decide to pay. You still decide whether to stamp, approve or reject the transaction.
+[![Chinese cover of Teller's Duty (囚徒的柜台). Open the game on Steam.](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@6611b63dbd8d3d65bea794860e61fb0d025043cd/docs/images/tellers-duty-cover.webp)](https://store.steampowered.com/app/3428570/Tellers_Duty/)
 
 ## Install
 
@@ -76,6 +76,28 @@ Launch the game through Steam. **F8** opens the panel below. Press F8 again to c
 ![Example settings panel in English and Simplified Chinese](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/language-preview.png)
 
 [English troubleshooting](#troubleshooting-and-removal) · [中文排查](docs/INSTALL.zh-CN.md) · [Build from source](BUILD.md)
+
+## Screenshots
+
+Look at the top-left corner of each screenshot. Both customers are pawning an item. The assistant shows what it checked, and you decide whether to accept the transaction.
+
+### Cash matches the pawn ticket · 金额相符
+
+The ticket is for **1,870**. The assistant counts **1,870** on the counter and reports no discrepancies in the fields it checked.
+
+![Teller's Duty Assistant shows 1,870 ready to pay for the customer in the green sweater.](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@6611b63dbd8d3d65bea794860e61fb0d025043cd/docs/images/pawn-match.webp)
+
+### Item not accepted today · 物品类型不符
+
+The customer has shown ID, but the pig on the counter falls under an item category you can’t accept today. The assistant flags the category in red. The ticket is for **181** and there’s no cash on the counter.
+
+![The assistant flags the pig as an ineligible item even though the customer has shown ID.](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@6611b63dbd8d3d65bea794860e61fb0d025043cd/docs/images/pawn-warning.webp)
+
+### Panel example in English and Simplified Chinese
+
+![Bilingual panel preview showing a pawn ticket for 375, 275 in cash and a missing ID](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/pawn-preview.png)
+
+In this example the customer wants 375. You have 275 on the counter. **F5** suggests two 50s and flags a missing ID. **F3** adds those notes if you decide to pay. You still decide whether to stamp, approve or reject the transaction.
 
 ## Controls
 
@@ -147,6 +169,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Mods\TellerAssistant.dll
 bd4e1553d368f3f3f37c4461ee1e1dbca0bc5d74c9c07728aa924dbe5cebaf5e
 ```
 
-Visit [Teller's Duty on Steam](https://store.steampowered.com/app/3428570/Tellers_Duty/).
+This mod does not read or write save files directly. Game actions can still affect progress. Back up your saves before trying mods.
 
-Unofficial fan project. No affiliation with the game's developer or publisher. This mod does not read or write save files directly. Game actions can still affect progress. Back up your saves before trying mods.
+## Copyright and credits
+
+Teller's Duty Assistant is a free, unofficial fan mod for [Teller's Duty](https://store.steampowered.com/app/3428570/Tellers_Duty/). Hiscory developed the game and publishes it with Gamersky Games. This project is independent of both companies and has no official endorsement.
+
+The game’s trademarks, logo, cover art, characters and game visuals in the screenshots belong to their respective rights holders. The cover identifies the supported game, and the screenshots show the mod in use. The [MIT License](LICENSE) covers the original contributions to this project and excludes third-party game materials.

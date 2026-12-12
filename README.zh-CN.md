@@ -1,16 +1,17 @@
 # 柜员助手 0.1.7
 
-**[下载玩家版 · TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[安装步骤](#安装教程)**  ·  [English](README.md)
+**[下载玩家版 · TellerAssistant-0.1.7-win-x64.zip](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/download/v0.1.7/TellerAssistant-0.1.7-win-x64.zip)**  ·  **[安装步骤](#安装教程)**  ·  [实机展示](#实机展示)  ·  [English](README.md)
 
 **下载位置**　[发布页](https://github.com/StaffBao/Teller-s-Duty-Assistant/releases/tag/v0.1.7) → **Assets** → **TellerAssistant-0.1.7-win-x64.zip**。你也可以直接在首页文件列表中找到这个 ZIP。
 
-![柜员助手中英文界面示意，典当单据金额 375，桌上已有 275，同时缺少身份证](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/pawn-preview.png)
+**适用游戏**　[《囚徒的柜台》Teller's Duty · 在 Steam 查看](https://store.steampowered.com/app/3428570/Tellers_Duty/)
 
-图中当票金额为 375，桌上已有 275。按 **F5** 可以看到还差两张 50，也能发现顾客还没给身份证。只有你决定付款时才按 **F3**。
+[![《囚徒的柜台》中文封面，点击进入 Steam 商店核对游戏](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@6611b63dbd8d3d65bea794860e61fb0d025043cd/docs/images/tellers-duty-cover.webp)](https://store.steampowered.com/app/3428570/Tellers_Duty/)
 
 《囚徒的柜台》Steam Windows x64 版非官方 MOD。助手核对单据、证件和桌面现金，也可以按你的指令配钞。是否接受交易、盖哪种章，由你决定。
 
 **只想核对就按 F5。准备好付款再按 F3。** 缺少证件时助手会提醒，仍允许你配钞。
+
 ## 安装教程
 
 退出游戏并备份存档。已有 MelonLoader 0.7.3 的玩家可跳过加载器的下载和安装。若游戏目录有 `TellerAssistant.install.tsv`，请继续使用配套更新器，或先用原安装器卸载再切换为手动安装。直接覆盖 DLL 会造成安装记录不匹配，影响后续回退。若 0.1.7 已加载，无需重装。
@@ -66,6 +67,28 @@
 
 ![柜员助手设置，中英文界面示意](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/language-preview.png)
 
+## 实机展示
+
+两位顾客都来典当。看左上角的「柜员助手」，就能知道哪些项目已经核对、哪里需要留意。是否收当仍由你决定。
+
+### 金额相符，已配齐 1,870
+
+当票金额是 **1,870**，柜台上也正好有 **1,870**。助手显示「已配齐」，已检查的项目中没有发现差异。
+
+![穿绿毛衣的顾客正在典当，左上角显示点钞 1,870，金额相符，已配齐](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@6611b63dbd8d3d65bea794860e61fb0d025043cd/docs/images/pawn-match.webp)
+
+### 已出示身份证，但今天不收这类物品
+
+这位顾客带来了一头猪。虽然已经出示身份证，今天的规定却不允许收当这类物品。左上角的红字提示「物品类型」不符合规定。当票金额为 **181**，柜台上还没有放钱。
+
+![顾客带着一头猪来典当，左上角提示物品类型不符合今日规定，身份证已出示](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@6611b63dbd8d3d65bea794860e61fb0d025043cd/docs/images/pawn-warning.webp)
+
+### 中英文面板示例
+
+![柜员助手中英文界面示意，典当单据金额 375，桌上已有 275，同时缺少身份证](https://cdn.jsdelivr.net/gh/StaffBao/Teller-s-Duty-Assistant@1fc8d2c4baeca3c11af9646cfdb3cffd8eb9f6d7/docs/images/pawn-preview.png)
+
+图中当票金额为 375，桌上已有 275。按 **F5** 可以看到还差两张 50，也能发现顾客还没给身份证。只有你决定付款时才按 **F3**。
+
 ## 柜台操作
 
 | 按键 | 功能 |
@@ -107,7 +130,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Mods\TellerAssistant.dll
 bd4e1553d368f3f3f37c4461ee1e1dbca0bc5d74c9c07728aa924dbe5cebaf5e
 ```
 
-本项目与游戏开发商和发行商无隶属关系。助手不直接读写存档，游戏仍会记录实际操作的结果。首次使用 MOD 前建议备份存档。
+助手不直接读写存档，游戏仍会记录实际操作的结果。首次使用 MOD 前建议备份存档。
 
 
 ## 选择语言
@@ -123,3 +146,9 @@ bd4e1553d368f3f3f37c4461ee1e1dbca0bc5d74c9c07728aa924dbe5cebaf5e
 - 同一个插件提供英文和简体中文。中文显示需要支持中文的字体，例如微软雅黑或 Noto Sans CJK SC。笔记本可能需要按住 Fn。
 - 尚未验证 Windows 10、ARM64、Linux、Steam Deck / Proton、macOS、纯手柄操作或其他游戏和加载器版本。
 - MelonLoader 的 [IL2CPP 环境说明](https://github.com/LavaGang/MelonLoader#requirements)列出 .NET 6 桌面运行时。微软已于 2024 年 11 月[结束对 .NET 6 的支持](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core)。安装前请评估该依赖。此包只提供助手，不附带运行时、加载器或游戏文件。
+
+## 版权与声明
+
+柜员助手是玩家为[《囚徒的柜台》（Teller's Duty）](https://store.steampowered.com/app/3428570/Tellers_Duty/)制作的免费非官方 MOD。游戏由 Hiscory 开发，Hiscory 与 Gamersky Games 共同发行。本项目与两家公司均无隶属关系，也未获得官方背书。
+
+游戏商标、标志、封面美术、角色及截图中的游戏画面归各自权利人所有。封面仅用于帮助玩家确认适用游戏，实机截图仅用于演示 MOD 功能。本仓库的 [MIT 许可证](LICENSE) 仅适用于本项目的原创内容，不涵盖第三方游戏素材。
